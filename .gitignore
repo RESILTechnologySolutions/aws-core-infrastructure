@@ -1,0 +1,10 @@
+# AWS credentials and keys
+*.pem
+*.csv
+.aws/
+
+# Environment files
+.env
+
+# System files
+.DS_Store
